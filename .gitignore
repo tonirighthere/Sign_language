@@ -1,0 +1,27 @@
+# Virtual Environment
+venv/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Models and Weights (Large files)
+weights/*.keras
+weights/*.h5
+weights/*.pkl
+
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
